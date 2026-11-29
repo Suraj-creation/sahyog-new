@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/readme/project-mark.svg" alt="Sahyog New project mark" width="112">
+  <img src="docs/readme/project-art.webp" alt="A mostly empty workspace crate reserved for a future iteration" width="220">
 </p>
 
 <h1 align="center">Sahyog New</h1>
